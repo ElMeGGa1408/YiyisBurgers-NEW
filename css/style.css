@@ -1,0 +1,224 @@
+/* --- Variables y Estilos Globales --- */
+:root {
+    --primary-color: #F2A74B; /* Naranja/Mostaza */
+    --secondary-color: #A63F03; /* Naranja oscuro/Rojo */
+    --dark-color: #262626; /* Negro/Gris oscuro */
+    --light-color: #f4f4f4; /* Gris claro */
+    --font-headers: 'Staatliches', cursive;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headers);
+    letter-spacing: 1.5px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* --- Header y Navegación --- */
+.header {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-headers);
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Sección Hero --- */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://placehold.co/1920x1080/A63F03/333?text=Yiyi_s+Burgers') no-repeat center center/cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--dark-color);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 900;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #ffbe6a;
+    transform: scale(1.05);
+}
+
+/* --- Sección Menú --- */
+.menu-section {
+    background-color: #fff;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: var(--light-color);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item h3 {
+    font-size: 1.8rem;
+    margin: 15px 0 10px;
+}
+
+.menu-item p {
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.menu-item .price {
+    font-family: var(--font-headers);
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* --- Secciones About y Contact --- */
+.about-section {
+    text-align: center;
+}
+.about-section p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+.contact-section {
+    background-color: var(--dark-color);
+    color: white;
+    text-align: center;
+}
+
+.contact-section p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #1c1c1c;
+    color: #aaa;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* --- Responsividad para Móviles --- */
+@media(max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+    .main-nav {
+        margin-top: 10px;
+    }
+    .main-nav a {
+        margin: 0 10px;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    section {
+        padding: 40px 0;
+    }
+}
